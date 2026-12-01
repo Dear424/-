@@ -9,7 +9,7 @@ world.afterEvents.entityHitEntity.subscribe((event) => {
         const inv = attacker.getComponent("minecraft:inventory")?.container;
         const item = inv?.getItem(attacker.selectedSlotIndex);
 
-        if (item && item.typeId === "minecraft:netherite_sword" && item.nameTag === "ดาบของเทพดี้") {
+        if (item && item.typeId === "minecraft:netherite_sword" {
             const loc = target.location;
             target.dimension.spawnEntity("minecraft:lightning_bolt", loc);
             target.dimension.createExplosion(loc, 2.0, { breaksBlocks: false, causesFire: false });
